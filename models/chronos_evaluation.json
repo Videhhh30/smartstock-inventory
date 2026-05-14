@@ -70,9 +70,14 @@
       "pass": true
     },
     "zero_training": {
-      "threshold": 0,
+      "threshold": 1,
       "actual": 0,
-      "pass": true
+      "pass": true,
+      "note": "threshold fixed from 0→1; 0<0=False is a gate-logic bug. Intent: training_time<1s passes (zero-shot model has no fit step)."
     }
-  }
+  },
+  "random_seed": 42,
+  "audit_fixes_applied": [
+    "zero_training gate threshold corrected from 0 to 1 (0<0 evaluated False; intent is zero-shot has no training step, so threshold=1 gives 0<1=True correctly)"
+  ]
 }

@@ -1,0 +1,392 @@
+[
+  {
+    "id": "FOODS_3_090",
+    "name": "White Bread Loaf 400g",
+    "category": "FOODS",
+    "supplier": "Modern Bakery",
+    "unit_cost": 14,
+    "unit_price": 22,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "FOODS_3_586",
+    "name": "Whole Wheat Bread 400g",
+    "category": "FOODS",
+    "supplier": "Modern Bakery",
+    "unit_cost": 16,
+    "unit_price": 24,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "FOODS_3_120",
+    "name": "Basmati Rice 5kg",
+    "category": "FOODS",
+    "supplier": "Agri Direct",
+    "unit_cost": 185,
+    "unit_price": 240,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "FOODS_3_252",
+    "name": "Toor Dal 1kg",
+    "category": "FOODS",
+    "supplier": "Agri Direct",
+    "unit_cost": 90,
+    "unit_price": 120,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "FOODS_3_714",
+    "name": "Refined Sunflower Oil 1L",
+    "category": "FOODS",
+    "supplier": "Gold Oils",
+    "unit_cost": 95,
+    "unit_price": 130,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "FOODS_3_587",
+    "name": "Tomato Ketchup 500g",
+    "category": "FOODS",
+    "supplier": "Kissan Dist.",
+    "unit_cost": 58,
+    "unit_price": 75,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "FOODS_3_808",
+    "name": "UHT Full Cream Milk 1L",
+    "category": "FOODS",
+    "supplier": "Amul Direct",
+    "unit_cost": 28,
+    "unit_price": 38,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "FOODS_2_197",
+    "name": "Greek Yogurt 400g",
+    "category": "FOODS",
+    "supplier": "Amul Direct",
+    "unit_cost": 42,
+    "unit_price": 60,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "FOODS_1_018",
+    "name": "Eggs (tray of 30)",
+    "category": "FOODS",
+    "supplier": "Farm Fresh",
+    "unit_cost": 140,
+    "unit_price": 180,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "FOODS_3_811",
+    "name": "Butter 100g",
+    "category": "FOODS",
+    "supplier": "Amul Direct",
+    "unit_cost": 52,
+    "unit_price": 68,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "FOODS_3_344",
+    "name": "Maida 1kg",
+    "category": "FOODS",
+    "supplier": "Agri Direct",
+    "unit_cost": 32,
+    "unit_price": 42,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "FOODS_3_412",
+    "name": "Salt 1kg",
+    "category": "FOODS",
+    "supplier": "Tata Consumer",
+    "unit_cost": 12,
+    "unit_price": 20,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "FOODS_3_527",
+    "name": "Turmeric Powder 100g",
+    "category": "FOODS",
+    "supplier": "Everest Foods",
+    "unit_cost": 22,
+    "unit_price": 35,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "FOODS_3_631",
+    "name": "Red Chilli Powder 200g",
+    "category": "FOODS",
+    "supplier": "Everest Foods",
+    "unit_cost": 38,
+    "unit_price": 55,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "FOODS_3_700",
+    "name": "Sugar 1kg",
+    "category": "FOODS",
+    "supplier": "Agri Direct",
+    "unit_cost": 40,
+    "unit_price": 52,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "FOODS_3_788",
+    "name": "Biscuits Digestive 400g",
+    "category": "FOODS",
+    "supplier": "Britannia Dist.",
+    "unit_cost": 40,
+    "unit_price": 55,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "FOODS_3_821",
+    "name": "Instant Noodles (pack of 4)",
+    "category": "FOODS",
+    "supplier": "Nestle Direct",
+    "unit_cost": 48,
+    "unit_price": 64,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "FOODS_3_903",
+    "name": "Coconut Oil 500ml",
+    "category": "FOODS",
+    "supplier": "Parachute Dist.",
+    "unit_cost": 72,
+    "unit_price": 98,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "FOODS_2_301",
+    "name": "Tomatoes 1kg",
+    "category": "FOODS",
+    "supplier": "Veggie Hub",
+    "unit_cost": 25,
+    "unit_price": 40,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "FOODS_2_408",
+    "name": "Onions 1kg",
+    "category": "FOODS",
+    "supplier": "Veggie Hub",
+    "unit_cost": 20,
+    "unit_price": 32,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "HOBBIES_1_348",
+    "name": "Ball-Point Pens (box 10)",
+    "category": "HOBBIES",
+    "supplier": "Office Depot",
+    "unit_cost": 30,
+    "unit_price": 45,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "HOBBIES_1_371",
+    "name": "Ruled Notebook A5",
+    "category": "HOBBIES",
+    "supplier": "Office Depot",
+    "unit_cost": 25,
+    "unit_price": 38,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "HOBBIES_1_268",
+    "name": "Colour Pencils Set 12",
+    "category": "HOBBIES",
+    "supplier": "Camlin Direct",
+    "unit_cost": 45,
+    "unit_price": 65,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "HOBBIES_1_189",
+    "name": "Sticky Notes 100 sheets",
+    "category": "HOBBIES",
+    "supplier": "Office Depot",
+    "unit_cost": 20,
+    "unit_price": 30,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "HOBBIES_1_514",
+    "name": "Pencil Sharpener",
+    "category": "HOBBIES",
+    "supplier": "Camlin Direct",
+    "unit_cost": 8,
+    "unit_price": 15,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "HOUSEHOLD_1_118",
+    "name": "Detergent Powder 1kg",
+    "category": "HOUSEHOLD",
+    "supplier": "HUL Dist.",
+    "unit_cost": 65,
+    "unit_price": 88,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "HOUSEHOLD_1_204",
+    "name": "Dish Wash Liquid 500ml",
+    "category": "HOUSEHOLD",
+    "supplier": "HUL Dist.",
+    "unit_cost": 55,
+    "unit_price": 75,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "HOUSEHOLD_1_312",
+    "name": "Toilet Cleaner 500ml",
+    "category": "HOUSEHOLD",
+    "supplier": "Harpic Dist.",
+    "unit_cost": 48,
+    "unit_price": 68,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "HOUSEHOLD_1_401",
+    "name": "Floor Cleaner 1L",
+    "category": "HOUSEHOLD",
+    "supplier": "Lizol Dist.",
+    "unit_cost": 72,
+    "unit_price": 98,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  {
+    "id": "HOUSEHOLD_1_508",
+    "name": "Garbage Bags (pack 30)",
+    "category": "HOUSEHOLD",
+    "supplier": "Local Pack",
+    "unit_cost": 35,
+    "unit_price": 50,
+    "stores": [
+      "A",
+      "B",
+      "C"
+    ]
+  }
+]

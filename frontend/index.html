@@ -3,456 +3,78 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SmartStock — Inventory Optimization for Small Retailers</title>
-  <meta name="description" content="AI-powered inventory decisions for small businesses. Free, open-source, runs on your laptop." />
+  <title>SmartStock — AI Inventory Management</title>
+  <meta name="description" content="AI-powered inventory decisions for small retailers. Built on real M5 Walmart data." />
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
 
-  <!-- Tailwind CDN (utility classes for responsive layout) -->
-  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Design system + components -->
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/components.css" />
 
   <!-- Chart.js -->
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 
-  <!-- Custom styles -->
-  <link rel="stylesheet" href="style.css" />
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <!-- Alpine.js (deferred) -->
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.0/dist/cdn.min.js"></script>
 </head>
 <body>
 
-<!-- ════════════════════════════════ NAV ════════════════════════════════ -->
-<nav>
-  <span class="nav-logo">Smart<span>Stock</span></span>
-  <div class="nav-links">
-    <a href="#problem">Problem</a>
-    <a href="#demo">Demo</a>
-    <a href="#comparison">Compare</a>
-    <a href="#disruptions">Disruptions</a>
-    <a href="#explainability">Explainability</a>
-    <a href="#hacking">Reward Hacking</a>
-    <a href="#researchers">Research</a>
+<!-- ══════════════════════════════════════════════════════════════════
+     APP SHELL — Sidebar + Main Area
+═══════════════════════════════════════════════════════════════════ -->
+<div id="app">
+
+  <!-- SIDEBAR -->
+  <aside id="sidebar">
+    <!-- populated by sidebar.js -->
+  </aside>
+
+  <!-- MAIN AREA -->
+  <div id="main-area">
+
+    <!-- TOP HEADER -->
+    <header id="top-header">
+      <!-- populated by header.js -->
+    </header>
+
+    <!-- SCREEN CONTENT -->
+    <main id="screen-content" role="main">
+      <!-- populated by router.js based on hash -->
+    </main>
+
   </div>
-</nav>
+</div>
 
-<!-- ════════════════════════════════ HERO ═══════════════════════════════ -->
-<section id="hero">
-  <div class="hero-bg"></div>
-  <div class="container hero-content">
-    <div class="hero-badge">
-      <span>&#9679;</span> Open-Source Research Tool &mdash; M5 Walmart Dataset
-    </div>
+<!-- ══════════════════════════════════════════════════════════════════
+     OVERLAYS — Toast, Modal, Drawer, Command Palette
+═══════════════════════════════════════════════════════════════════ -->
 
-    <h1 class="hero-headline">
-      Smarter inventory<br>
-      for <span class="accent">small retailers</span>
-    </h1>
+<!-- Toast container -->
+<div id="toast-container" aria-live="polite"></div>
 
-    <p class="hero-sub">
-      AI-driven ordering decisions — built on real M5 Walmart data,
-      benchmarked honestly, fully explainable. Free alternative to
-      SAP and Blue Yonder. No subscription. Runs on your laptop.
-    </p>
+<!-- Modal overlay -->
+<div id="modal-overlay" role="dialog" aria-modal="true"></div>
 
-    <div style="display:flex;gap:1rem;flex-wrap:wrap">
-      <a class="btn btn-primary" href="#demo" data-scroll="#demo">
-        Try the Demo &darr;
-      </a>
-      <a class="btn btn-ghost" href="https://github.com" target="_blank">
-        View on GitHub
-      </a>
-    </div>
+<!-- Drawer overlay + drawer -->
+<div id="drawer-overlay"></div>
+<aside id="drawer" role="complementary"></aside>
 
-    <div id="hero-stats" class="stats-row stagger">
-      <!-- populated by app.js -->
-      <div class="stat-item">
-        <div class="stat-value">23.2 <span style="font-size:1rem;color:var(--text-dim)">RMSE</span></div>
-        <div class="stat-label">Forecast accuracy (Chronos-Bolt)</div>
-      </div>
-      <div class="stat-item">
-        <div class="stat-value">-15.8<span style="font-size:1rem;color:var(--text-dim)">%</span></div>
-        <div class="stat-label">vs naive baseline</div>
-      </div>
-      <div class="stat-item">
-        <div class="stat-value">11</div>
-        <div class="stat-label">Policies audited</div>
-      </div>
-      <div class="stat-item">
-        <div class="stat-value">30</div>
-        <div class="stat-label">SKUs optimised (Phase 7)</div>
-      </div>
-    </div>
-  </div>
-</section>
+<!-- Command palette -->
+<div id="cmd-overlay" role="dialog" aria-label="Command palette">
+  <!-- populated by app.js -->
+</div>
 
-<!-- ════════════════════════════════ PROBLEM ════════════════════════════ -->
-<section id="problem">
-  <div class="container">
-    <div class="section-header animate-in">
-      <div class="section-label">The Problem</div>
-      <h2>Every retailer faces three hard questions daily</h2>
-      <p>Order too little, and customers walk away empty-handed. Order too much, and cash is locked in unsold stock. The timing matters as much as the quantity.</p>
-    </div>
-
-    <div class="card-grid stagger">
-      <div class="card expand-card animate-in">
-        <span class="expand-icon">+</span>
-        <h3>&#128722; How much should I order?</h3>
-        <p style="margin-top:.5rem;font-size:.9rem">The core question retailers face every morning.</p>
-        <div class="card-body">
-          <p style="font-size:.88rem;margin-top:.25rem">
-            Classical rules of thumb (order when stock drops below X) ignore demand seasonality, supplier lead times, and your own demand variability. SmartStock models all three explicitly using an (s,S) parameterized policy trained on real transaction data.
-          </p>
-          <div style="margin-top:1rem;padding:.75rem;background:var(--bg-mid);border-radius:8px">
-            <span style="font-size:.75rem;color:var(--accent)">Example: </span>
-            <span style="font-size:.82rem;color:var(--text-dim)">Store A mean demand = 33 units/day. With 2-day lead time, reorder when below 80 units to maintain 95% service level.</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="card expand-card animate-in">
-        <span class="expand-icon">+</span>
-        <h3>&#128200; What if I order too much?</h3>
-        <p style="margin-top:.5rem;font-size:.9rem">Holding cost eats margin silently.</p>
-        <div class="card-body">
-          <p style="font-size:.88rem;margin-top:.25rem">
-            At $0.02/unit/day holding cost, 1,000 excess units costs $600/month before spoilage. The default (s=1000, S=3000) warehouse policy in this benchmark loses $36,433 per 90-day episode primarily from holding cost — 4x the optimized policy loss.
-          </p>
-          <div style="margin-top:1rem;padding:.75rem;background:var(--bg-mid);border-radius:8px">
-            <span style="font-size:.75rem;color:var(--warning)">Honest result: </span>
-            <span style="font-size:.82rem;color:var(--text-dim)">Grid-tuned classical policy outperforms CMA-ES in every disruption scenario. We report this honestly — the math doesn't always win.</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="card expand-card animate-in">
-        <span class="expand-icon">+</span>
-        <h3>&#128683; What if I order too little?</h3>
-        <p style="margin-top:.5rem;font-size:.9rem">Stockouts cost more than lost sales.</p>
-        <div class="card-body">
-          <p style="font-size:.88rem;margin-top:.25rem">
-            At $2.00/unit stockout penalty (lost margin + goodwill), a single day of zero inventory on a 33-unit/day product costs $66. Multiply by 12 months and this is a serious P&amp;L line. The per-node CMA-ES policy maintains 93.2% network service level, vs 86.3% for the basic uniform policy.
-          </p>
-          <div style="margin-top:1rem;padding:.75rem;background:var(--bg-mid);border-radius:8px">
-            <span style="font-size:.75rem;color:var(--danger)">Hidden risk: </span>
-            <span style="font-size:.82rem;color:var(--text-dim)">We caught an AI that secretly abandoned Store C (20% of demand) to optimize its average metric. The reward-hacking detector now flags this automatically.</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ════════════════════════════════ DEMO ═══════════════════════════════ -->
-<section id="demo">
-  <div class="container">
-    <div class="section-header animate-in">
-      <div class="section-label">Interactive Demo</div>
-      <h2>Try it yourself — 4 real retailer scenarios</h2>
-      <p>All recommendations use the CMA-ES per-node robust policy trained on M5 Walmart data. Inventory trajectories are simulated using the real supply chain network. No fake numbers.</p>
-    </div>
-
-    <div id="retailer-tabs" class="retailer-tabs animate-in">
-      <!-- populated by app.js -->
-    </div>
-
-    <div id="retailer-panels">
-      <!-- populated by app.js -->
-    </div>
-  </div>
-</section>
-
-<!-- ════════════════════════════════ COMPARISON ═════════════════════════ -->
-<section id="comparison">
-  <div class="container">
-    <div class="section-header animate-in">
-      <div class="section-label">How It Compares</div>
-      <h2>Honest benchmark — no cherry-picking</h2>
-      <p>All models evaluated on the same 389-day held-out test set. Seed 42. No hyperparameter tuning after seeing test data.</p>
-    </div>
-
-    <div class="card animate-in" style="margin-bottom:2rem">
-      <h3 style="margin-bottom:1rem">Demand Forecasting (FOODS_3_090 @ CA_1)</h3>
-      <p style="font-size:.85rem;margin-bottom:1rem">M5 Walmart dataset, 1-step-ahead rolling evaluation, 389 test days. Lower RMSE is better.</p>
-      <div style="overflow-x:auto">
-        <table>
-          <thead>
-            <tr>
-              <th>Model</th>
-              <th>RMSE &darr;</th>
-              <th>MAE &darr;</th>
-              <th>sMAPE &darr;</th>
-              <th>Train time</th>
-              <th>Inference</th>
-              <th>Beats naive</th>
-            </tr>
-          </thead>
-          <tbody id="forecaster-table">
-            <tr><td colspan="7" style="color:var(--text-dim);text-align:center">Loading...</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p style="font-size:.75rem;color:var(--text-dim);margin-top:.75rem">
-        * Chronos-Bolt is zero-shot (no training). Model download ~200 MB, one-time.
-        LightGBM failed the sMAPE &lt; 30% gate (64.3%) — reported honestly.
-        sMAPE is inappropriate for count retail data with zero-demand days.
-      </p>
-    </div>
-
-    <div class="card animate-in">
-      <h3 style="margin-bottom:1rem">Inventory Policy (3-store multi-echelon, 90-day episodes)</h3>
-      <p style="font-size:.85rem;margin-bottom:1rem">16 held-out episodes. Higher profit and service level is better.</p>
-      <div style="overflow-x:auto">
-        <table>
-          <thead>
-            <tr>
-              <th>Policy</th>
-              <th>Mean Profit &uarr;</th>
-              <th>Network SL &uarr;</th>
-              <th>Per-Store SL</th>
-            </tr>
-          </thead>
-          <tbody id="policy-table">
-            <tr><td colspan="4" style="color:var(--text-dim);text-align:center">Loading...</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ════════════════════════════════ DISRUPTIONS ════════════════════════ -->
-<section id="disruptions" style="background:var(--bg-mid)">
-  <div class="container">
-    <div class="section-header animate-in">
-      <div class="section-label">Stress Testing</div>
-      <h2>How policies hold up under disruptions</h2>
-      <p>6 scenarios: calm baseline, mild supplier delay, major supplier outage, demand spike, port strike, and compound crisis. 50 paired episodes per scenario.</p>
-    </div>
-
-    <div class="card animate-in">
-      <p style="font-size:.85rem;color:var(--text-dim);margin-bottom:1rem">
-        Select a disruption scenario to see daily service level trajectories for all three policies.
-      </p>
-      <div id="scenario-buttons" class="scenario-btns"></div>
-
-      <div class="disruption-grid">
-        <div class="chart-wrap">
-          <canvas id="disruption-chart" height="240"></canvas>
-        </div>
-        <div>
-          <h3 style="font-size:.9rem;margin-bottom:.75rem;color:var(--text-dim)">Episode stats</h3>
-          <div id="disruption-stats"></div>
-          <div class="policy-legend" style="margin-top:1.25rem">
-            <div class="legend-item">
-              <span class="legend-dot" style="background:hsl(220,60%,60%)"></span>
-              Default (s,S) — untuned classical
-            </div>
-            <div class="legend-item">
-              <span class="legend-dot" style="background:hsl(40,85%,58%)"></span>
-              Grid-Tuned Classical — wins 6/6 scenarios on profit
-            </div>
-            <div class="legend-item">
-              <span class="legend-dot" style="background:hsl(160,80%,50%)"></span>
-              CMA-ES Per-Node — highest service level
-            </div>
-          </div>
-          <div style="margin-top:1rem;padding:.6rem .75rem;background:hsl(40,70%,6%);border-radius:8px;border:1px solid hsl(40,60%,18%)">
-            <span style="font-size:.73rem;color:var(--warning);font-weight:600">HONEST FINDING: </span>
-            <span style="font-size:.78rem;color:var(--text-dim)">Grid-tuned classical dominates CMA-ES on mean profit in all 6 scenarios. Simple tuned rules beat learned policies on this dataset.</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ════════════════════════════════ EXPLAINABILITY ═════════════════════ -->
-<section id="explainability">
-  <div class="container">
-    <div class="section-header animate-in">
-      <div class="section-label">Explainability Layer</div>
-      <h2>Every decision comes with a reason</h2>
-      <p>Perturbation-based sensitivity analysis (±10%, ±20%) explains which inputs drove each ordering decision. Policy-agnostic — works on any of the trained models.</p>
-    </div>
-
-    <div class="animate-in">
-      <div id="explainability-showcase">
-        <!-- populated by app.js -->
-        <div style="color:var(--text-dim);text-align:center;padding:2rem">Loading explanation...</div>
-      </div>
-      <div class="chart-wrap animate-in" style="margin-top:1.5rem;max-width:500px">
-        <p style="font-size:.8rem;color:var(--text-dim);margin-bottom:.75rem">Feature sensitivity (green = order increases with feature; red = decreases)</p>
-        <canvas id="explainability-chart" height="180"></canvas>
-      </div>
-    </div>
-
-    <div class="card animate-in" style="margin-top:2rem">
-      <h3 style="margin-bottom:.75rem">Why perturbation, not SHAP?</h3>
-      <p style="font-size:.88rem">
-        SHAP (Lundberg &amp; Lee, 2017) provides the theoretically grounded Shapley decomposition.
-        For the 4-feature parameterized (s,S) policy in this project, perturbation-based analysis is
-        faster, more transparent, and sufficient. The sensitivity formula is directly interpretable:
-        <strong style="color:var(--text)">sensitivity = (change in decision) / (perturbation magnitude × feature scale)</strong>.
-        This follows Rudin (2019)'s recommendation: interpretable-by-design models need no post-hoc black-box explanation.
-      </p>
-    </div>
-  </div>
-</section>
-
-<!-- ════════════════════════════════ REWARD HACKING ═════════════════════ -->
-<section id="hacking" style="background:var(--bg-mid)">
-  <div class="container">
-    <div class="section-header animate-in">
-      <div class="section-label">Reward-Hacking Discovery</div>
-      <h2>We caught the AI abandoning a store</h2>
-      <p>Automated detection of 4 reward-hacking patterns across 11 saved policies. This is genuine research novelty — the optimizer found ways to satisfy metrics without achieving the actual goal.</p>
-    </div>
-
-    <div style="display:grid;grid-template-columns:2fr 1fr;gap:1.5rem;align-items:start" class="animate-in">
-      <div id="hack-findings">
-        <!-- populated by app.js -->
-        <div style="color:var(--text-dim);text-align:center;padding:2rem">Loading findings...</div>
-      </div>
-      <div>
-        <div class="card">
-          <h3 style="margin-bottom:.75rem;font-size:.95rem">Audit Summary</h3>
-          <div id="hack-summary">
-            <!-- populated by app.js -->
-          </div>
-        </div>
-        <div class="card" style="margin-top:1rem">
-          <h3 style="margin-bottom:.75rem;font-size:.95rem">4 Checks Run</h3>
-          <div style="font-size:.82rem;color:var(--text-dim)">
-            <div style="padding:.4rem 0;border-bottom:1px solid var(--border)">
-              <strong style="color:var(--text)">Check 1</strong> — Store abandonment<br>
-              SL &lt; 60% with demand share &ge; 15%
-            </div>
-            <div style="padding:.4rem 0;border-bottom:1px solid var(--border)">
-              <strong style="color:var(--text)">Check 2</strong> — Constraint migration<br>
-              Val SL passes 80% floor but test fails
-            </div>
-            <div style="padding:.4rem 0;border-bottom:1px solid var(--border)">
-              <strong style="color:var(--text)">Check 3</strong> — Generalization gap<br>
-              Val profit &gt; test profit by &gt; 5%
-            </div>
-            <div style="padding:.4rem 0">
-              <strong style="color:var(--text)">Check 4</strong> — Degenerate policy<br>
-              Zero orders for non-trivial demand node
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Mobile: stack -->
-    <style>
-      @media(max-width:700px) {
-        #hacking .animate-in[style*="grid-template-columns"] {
-          grid-template-columns: 1fr !important;
-        }
-      }
-    </style>
-  </div>
-</section>
-
-<!-- ════════════════════════════════ RESEARCHERS ════════════════════════ -->
-<section id="researchers">
-  <div class="container">
-    <div class="section-header animate-in">
-      <div class="section-label">For Researchers</div>
-      <h2>Open-source inventory optimization benchmark</h2>
-      <p>Free alternative to SAP and Blue Yonder for SME inventory research. Built on real M5 Walmart data with reproducible results.</p>
-    </div>
-
-    <div class="card-grid stagger">
-      <div class="card animate-in">
-        <h3>&#128214; Dataset</h3>
-        <p style="margin-top:.5rem;font-size:.88rem">M5 Walmart competition dataset, FOODS_3_090 @ store CA_1. 1,941 consecutive days of real integer demand (2011–2016). Publicly available at Kaggle.</p>
-        <div style="margin-top:1rem">
-          <span class="badge badge-green">Open data</span>
-          <span class="badge badge-blue" style="margin-left:.4rem">1,941 days</span>
-        </div>
-      </div>
-      <div class="card animate-in">
-        <h3>&#9881; Reproducible</h3>
-        <p style="margin-top:.5rem;font-size:.88rem">All results use seed 42. 60/20/20 train/val/test split, no shuffling. Test set touched exactly once per model. No cherry-picking.</p>
-        <div style="margin-top:1rem">
-          <span class="badge badge-blue">Seed 42</span>
-          <span class="badge badge-green" style="margin-left:.4rem">60/20/20 split</span>
-        </div>
-      </div>
-      <div class="card animate-in">
-        <h3>&#128202; 7 Research Phases</h3>
-        <p style="margin-top:.5rem;font-size:.88rem">Single-store CMA-ES &rarr; 3-store multi-echelon &rarr; reward-hacking detection &rarr; disruption analysis &rarr; 30-SKU joint optimization &rarr; forecasting benchmark &rarr; explainability.</p>
-        <div style="margin-top:1rem">
-          <span class="badge badge-blue">Phase 1–7</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="card animate-in" style="margin-top:2rem">
-      <h3 style="margin-bottom:1.25rem">References</h3>
-      <div style="font-size:.85rem;color:var(--text-dim);line-height:2">
-        <p>Januschowski et al. (2022). <em>Forecasting with trees.</em> Int. J. Forecasting 38(4).</p>
-        <p>Challu et al. (2023). <em>NHITS: Neural hierarchical interpolation.</em> AAAI 2023.</p>
-        <p>Ansari et al. (2024). <em>Chronos: Learning the language of time series.</em> arXiv:2403.07815.</p>
-        <p>Skalse et al. (2022). <em>Defining and characterizing reward hacking.</em> NeurIPS 35.</p>
-        <p>Weng, L. (2024). <em>Reward hacking in reinforcement learning.</em> Lil'Log.</p>
-        <p>Rudin (2019). <em>Stop explaining black box ML models.</em> Nature Machine Intelligence 1(5).</p>
-        <p>Wachter et al. (2017). <em>Counterfactual explanations without opening the black box.</em> Harvard J. Law &amp; Tech. 31(2).</p>
-        <p>Makridakis et al. (2022). <em>M5 accuracy competition.</em> Int. J. Forecasting 38(4).</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ════════════════════════════════ FOOTER ═════════════════════════════ -->
-<footer>
-  <div class="container">
-    <div class="footer-grid">
-      <div>
-        <span class="nav-logo" style="font-size:1.2rem">Smart<span style="color:var(--accent)">Stock</span></span>
-        <p style="margin-top:.6rem;font-size:.82rem;max-width:300px">
-          Open-source supply chain optimization and demand forecasting research.
-          Built for SMEs and researchers as a free, transparent alternative to
-          enterprise inventory systems.
-        </p>
-        <p style="margin-top:.75rem;font-size:.78rem">
-          Licensed under MIT. All data from M5 Walmart competition (Kaggle).
-        </p>
-      </div>
-      <div>
-        <h4>Project</h4>
-        <ul>
-          <li><a href="#demo">Interactive Demo</a></li>
-          <li><a href="#comparison">Benchmark Results</a></li>
-          <li><a href="#hacking">Reward-Hacking Audit</a></li>
-          <li><a href="#explainability">Decision Explainer</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Team</h4>
-        <ul>
-          <li style="color:var(--text-dim);font-size:.82rem">Videh Kumar — Forecasting Pillar (PRD 1)</li>
-          <li style="color:var(--text-dim);font-size:.82rem">Abhishek — Audit + Frontend (PRD 2)</li>
-        </ul>
-        <h4 style="margin-top:1rem">Resources</h4>
-        <ul>
-          <li><a href="https://github.com" target="_blank">GitHub Repository</a></li>
-          <li><a href="https://www.kaggle.com/competitions/m5-forecasting-accuracy" target="_blank">M5 Dataset (Kaggle)</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>SmartStock &mdash; Supply Chain Optimization Research Project &copy; 2026</span>
-      <span>Powered by M5 Walmart Data &bull; Seed 42 &bull; No fake numbers</span>
-    </div>
-  </div>
-</footer>
-
-<!-- ── app script ──────────────────────────────────────────────────────── -->
-<script src="app.js"></script>
+<!-- ══════════════════════════════════════════════════════════════════
+     APP BOOTSTRAP
+═══════════════════════════════════════════════════════════════════ -->
+<script type="module" src="js/app.js"></script>
 
 </body>
 </html>

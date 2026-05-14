@@ -1,0 +1,2612 @@
+{
+  "FOODS_3_090": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.327,
+        "direction": "up",
+        "value": 1.99
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.296,
+        "direction": "up",
+        "value": 0.97
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.292,
+        "direction": "up",
+        "value": 0.52
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.045,
+        "direction": "down",
+        "value": 1.96
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.04,
+        "direction": "up",
+        "value": 1.72
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 600,
+        "delta": "+100"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 430,
+        "delta": "-70"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 395,
+        "delta": "-105"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 445,
+        "delta": "-55"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 355,
+        "delta": "-145"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 9,
+      "within_20pct": 13,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      0.99,
+      1.07,
+      0.98,
+      0.96,
+      0.92,
+      0.99,
+      0.9,
+      0.91,
+      1.11,
+      1.08,
+      0.86,
+      1.05,
+      1.03,
+      1.13
+    ]
+  },
+  "FOODS_3_586": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.397,
+        "direction": "up",
+        "value": 1.44
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.265,
+        "direction": "up",
+        "value": 1.78
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.2,
+        "direction": "up",
+        "value": 0.72
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.108,
+        "direction": "down",
+        "value": 0.38
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.03,
+        "direction": "up",
+        "value": 1.05
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 360,
+        "delta": "+60"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 258,
+        "delta": "-42"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 237,
+        "delta": "-63"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 267,
+        "delta": "-33"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 213,
+        "delta": "-87"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 13,
+      "within_20pct": 12,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      1.08,
+      1.08,
+      0.89,
+      1.15,
+      0.92,
+      1.12,
+      1.02,
+      1.02,
+      1.08,
+      1.1,
+      0.92,
+      1.11,
+      1.15,
+      1.01
+    ]
+  },
+  "FOODS_3_120": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.286,
+        "direction": "up",
+        "value": 0.6
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.23,
+        "direction": "up",
+        "value": 1.45
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.216,
+        "direction": "up",
+        "value": 1.24
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.161,
+        "direction": "down",
+        "value": 0.38
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.107,
+        "direction": "up",
+        "value": 0.89
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 180,
+        "delta": "+30"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 129,
+        "delta": "-21"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 118,
+        "delta": "-31"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 133,
+        "delta": "-16"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 106,
+        "delta": "-43"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 14,
+      "within_20pct": 14,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      1.09,
+      0.95,
+      0.97,
+      0.89,
+      0.96,
+      1.08,
+      0.99,
+      1.1,
+      0.94,
+      1.06,
+      1.09,
+      1.12,
+      1.02,
+      1.14
+    ]
+  },
+  "FOODS_3_252": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.362,
+        "direction": "up",
+        "value": 1.87
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.312,
+        "direction": "up",
+        "value": 1.74
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.136,
+        "direction": "up",
+        "value": 0.46
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.114,
+        "direction": "down",
+        "value": 1.53
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.076,
+        "direction": "up",
+        "value": 0.62
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 240,
+        "delta": "+40"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 172,
+        "delta": "-28"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 158,
+        "delta": "-42"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 178,
+        "delta": "-22"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 142,
+        "delta": "-57"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 11,
+      "within_20pct": 14,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      1.05,
+      1.03,
+      1.11,
+      0.91,
+      1.08,
+      1.07,
+      1.02,
+      0.99,
+      1.11,
+      0.95,
+      1.14,
+      0.85,
+      1.13,
+      1.14
+    ]
+  },
+  "FOODS_3_714": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.409,
+        "direction": "up",
+        "value": 0.65
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.247,
+        "direction": "up",
+        "value": 1.86
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.196,
+        "direction": "up",
+        "value": 1.24
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.099,
+        "direction": "down",
+        "value": 1.62
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.049,
+        "direction": "up",
+        "value": 0.95
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 240,
+        "delta": "+40"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 172,
+        "delta": "-28"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 158,
+        "delta": "-42"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 178,
+        "delta": "-22"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 142,
+        "delta": "-57"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 13,
+      "within_20pct": 13,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      0.94,
+      0.96,
+      1.11,
+      0.99,
+      1.09,
+      1.07,
+      1.08,
+      0.95,
+      0.91,
+      0.94,
+      0.86,
+      1.11,
+      1.07,
+      0.85
+    ]
+  },
+  "FOODS_3_587": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.307,
+        "direction": "up",
+        "value": 0.69
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.249,
+        "direction": "up",
+        "value": 1.27
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.236,
+        "direction": "up",
+        "value": 0.72
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.126,
+        "direction": "down",
+        "value": 1.24
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.082,
+        "direction": "up",
+        "value": 1.9
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 120,
+        "delta": "+20"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 86,
+        "delta": "-14"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 79,
+        "delta": "-21"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 89,
+        "delta": "-11"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 71,
+        "delta": "-28"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 11,
+      "within_20pct": 13,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      1.08,
+      1.0,
+      1.07,
+      1.07,
+      0.99,
+      1.07,
+      0.96,
+      0.89,
+      1.01,
+      0.91,
+      1.12,
+      1.15,
+      1.14,
+      1.01
+    ]
+  },
+  "FOODS_3_808": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.47,
+        "direction": "up",
+        "value": 0.53
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.458,
+        "direction": "up",
+        "value": 1.37
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.042,
+        "direction": "up",
+        "value": 0.42
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.027,
+        "direction": "down",
+        "value": 0.56
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.003,
+        "direction": "up",
+        "value": 0.67
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 540,
+        "delta": "+90"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 387,
+        "delta": "-63"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 355,
+        "delta": "-94"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 400,
+        "delta": "-49"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 319,
+        "delta": "-130"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 12,
+      "within_20pct": 13,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      0.87,
+      1.04,
+      1.13,
+      1.12,
+      1.05,
+      0.85,
+      1.01,
+      0.97,
+      0.86,
+      1.07,
+      1.01,
+      0.94,
+      1.0,
+      1.06
+    ]
+  },
+  "FOODS_2_197": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.314,
+        "direction": "up",
+        "value": 0.71
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.307,
+        "direction": "up",
+        "value": 1.35
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.175,
+        "direction": "up",
+        "value": 0.73
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.144,
+        "direction": "down",
+        "value": 0.9
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.06,
+        "direction": "up",
+        "value": 1.65
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 240,
+        "delta": "+40"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 172,
+        "delta": "-28"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 158,
+        "delta": "-42"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 178,
+        "delta": "-22"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 142,
+        "delta": "-57"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 9,
+      "within_20pct": 13,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      1.14,
+      0.99,
+      0.92,
+      1.06,
+      0.94,
+      1.1,
+      0.87,
+      1.15,
+      1.04,
+      0.86,
+      0.97,
+      0.96,
+      0.99,
+      1.04
+    ]
+  },
+  "FOODS_1_018": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.324,
+        "direction": "up",
+        "value": 1.96
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.27,
+        "direction": "up",
+        "value": 1.96
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.247,
+        "direction": "up",
+        "value": 1.82
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.127,
+        "direction": "down",
+        "value": 1.86
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.032,
+        "direction": "up",
+        "value": 0.69
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 180,
+        "delta": "+30"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 129,
+        "delta": "-21"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 118,
+        "delta": "-31"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 133,
+        "delta": "-16"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 106,
+        "delta": "-43"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 14,
+      "within_20pct": 14,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      0.93,
+      1.13,
+      1.06,
+      0.93,
+      1.01,
+      1.05,
+      0.9,
+      1.11,
+      0.85,
+      0.91,
+      0.89,
+      1.1,
+      1.1,
+      1.13
+    ]
+  },
+  "FOODS_3_811": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.287,
+        "direction": "up",
+        "value": 1.22
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.229,
+        "direction": "up",
+        "value": 0.95
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.192,
+        "direction": "up",
+        "value": 1.56
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.191,
+        "direction": "down",
+        "value": 1.64
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.101,
+        "direction": "up",
+        "value": 1.47
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 180,
+        "delta": "+30"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 129,
+        "delta": "-21"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 118,
+        "delta": "-31"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 133,
+        "delta": "-16"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 106,
+        "delta": "-43"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 9,
+      "within_20pct": 13,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      0.87,
+      0.98,
+      1.1,
+      0.95,
+      1.08,
+      1.14,
+      0.97,
+      1.08,
+      0.86,
+      0.93,
+      1.15,
+      1.0,
+      0.96,
+      1.13
+    ]
+  },
+  "FOODS_3_344": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.274,
+        "direction": "up",
+        "value": 1.66
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.267,
+        "direction": "up",
+        "value": 1.51
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.25,
+        "direction": "up",
+        "value": 0.44
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.174,
+        "direction": "down",
+        "value": 0.56
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.035,
+        "direction": "up",
+        "value": 1.51
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 300,
+        "delta": "+50"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 215,
+        "delta": "-35"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 197,
+        "delta": "-52"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 222,
+        "delta": "-27"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 177,
+        "delta": "-72"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 14,
+      "within_20pct": 12,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      1.07,
+      0.95,
+      0.88,
+      0.85,
+      0.94,
+      0.96,
+      0.93,
+      0.89,
+      0.91,
+      0.98,
+      1.02,
+      0.97,
+      0.86,
+      0.96
+    ]
+  },
+  "FOODS_3_412": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.353,
+        "direction": "up",
+        "value": 0.96
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.228,
+        "direction": "up",
+        "value": 0.44
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.192,
+        "direction": "up",
+        "value": 1.83
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.172,
+        "direction": "down",
+        "value": 1.84
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.055,
+        "direction": "up",
+        "value": 1.96
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 240,
+        "delta": "+40"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 172,
+        "delta": "-28"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 158,
+        "delta": "-42"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 178,
+        "delta": "-22"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 142,
+        "delta": "-57"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 13,
+      "within_20pct": 12,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      1.06,
+      0.9,
+      0.93,
+      0.93,
+      0.89,
+      0.9,
+      0.93,
+      0.94,
+      1.08,
+      0.96,
+      1.13,
+      1.07,
+      1.0,
+      1.04
+    ]
+  },
+  "FOODS_3_527": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.458,
+        "direction": "up",
+        "value": 0.95
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.249,
+        "direction": "up",
+        "value": 1.77
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.215,
+        "direction": "up",
+        "value": 1.05
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.074,
+        "direction": "down",
+        "value": 1.03
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.004,
+        "direction": "up",
+        "value": 1.7
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 240,
+        "delta": "+40"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 172,
+        "delta": "-28"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 158,
+        "delta": "-42"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 178,
+        "delta": "-22"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 142,
+        "delta": "-57"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 14,
+      "within_20pct": 12,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      0.94,
+      1.03,
+      1.06,
+      0.99,
+      0.9,
+      0.97,
+      0.95,
+      1.07,
+      1.04,
+      1.14,
+      1.08,
+      0.95,
+      0.93,
+      1.09
+    ]
+  },
+  "FOODS_3_631": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.373,
+        "direction": "up",
+        "value": 1.6
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.349,
+        "direction": "up",
+        "value": 0.35
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.137,
+        "direction": "up",
+        "value": 1.54
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.075,
+        "direction": "down",
+        "value": 1.9
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.066,
+        "direction": "up",
+        "value": 0.66
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 240,
+        "delta": "+40"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 172,
+        "delta": "-28"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 158,
+        "delta": "-42"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 178,
+        "delta": "-22"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 142,
+        "delta": "-57"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 11,
+      "within_20pct": 11,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      1.1,
+      1.09,
+      0.97,
+      1.0,
+      1.04,
+      0.92,
+      1.05,
+      1.06,
+      1.09,
+      0.87,
+      1.15,
+      0.99,
+      0.97,
+      1.0
+    ]
+  },
+  "FOODS_3_700": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.278,
+        "direction": "up",
+        "value": 1.82
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.239,
+        "direction": "up",
+        "value": 1.21
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.209,
+        "direction": "up",
+        "value": 1.38
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.164,
+        "direction": "down",
+        "value": 0.44
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.11,
+        "direction": "up",
+        "value": 1.61
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 240,
+        "delta": "+40"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 172,
+        "delta": "-28"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 158,
+        "delta": "-42"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 178,
+        "delta": "-22"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 142,
+        "delta": "-57"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 14,
+      "within_20pct": 13,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      0.9,
+      1.03,
+      1.02,
+      1.04,
+      1.04,
+      1.14,
+      0.95,
+      1.09,
+      0.88,
+      0.88,
+      0.92,
+      1.07,
+      1.02,
+      1.06
+    ]
+  },
+  "FOODS_3_788": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.284,
+        "direction": "up",
+        "value": 0.56
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.28,
+        "direction": "up",
+        "value": 2.0
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.191,
+        "direction": "up",
+        "value": 1.12
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.154,
+        "direction": "down",
+        "value": 0.8
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.091,
+        "direction": "up",
+        "value": 1.86
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 240,
+        "delta": "+40"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 172,
+        "delta": "-28"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 158,
+        "delta": "-42"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 178,
+        "delta": "-22"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 142,
+        "delta": "-57"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 9,
+      "within_20pct": 11,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      1.1,
+      1.07,
+      0.95,
+      0.95,
+      1.09,
+      1.01,
+      0.95,
+      0.88,
+      1.07,
+      0.99,
+      0.87,
+      0.86,
+      1.06,
+      0.86
+    ]
+  },
+  "FOODS_3_821": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.318,
+        "direction": "up",
+        "value": 1.18
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.274,
+        "direction": "up",
+        "value": 1.24
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.253,
+        "direction": "up",
+        "value": 0.86
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.117,
+        "direction": "down",
+        "value": 1.02
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.038,
+        "direction": "up",
+        "value": 1.09
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 240,
+        "delta": "+40"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 172,
+        "delta": "-28"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 158,
+        "delta": "-42"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 178,
+        "delta": "-22"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 142,
+        "delta": "-57"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 12,
+      "within_20pct": 12,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      0.91,
+      1.05,
+      0.97,
+      1.07,
+      1.11,
+      0.98,
+      0.98,
+      0.85,
+      0.91,
+      0.93,
+      1.06,
+      1.09,
+      1.02,
+      1.09
+    ]
+  },
+  "FOODS_3_903": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.356,
+        "direction": "up",
+        "value": 1.13
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.285,
+        "direction": "up",
+        "value": 1.94
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.194,
+        "direction": "up",
+        "value": 0.83
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.105,
+        "direction": "down",
+        "value": 0.96
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.06,
+        "direction": "up",
+        "value": 0.97
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 240,
+        "delta": "+40"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 172,
+        "delta": "-28"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 158,
+        "delta": "-42"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 178,
+        "delta": "-22"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 142,
+        "delta": "-57"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 9,
+      "within_20pct": 13,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      0.96,
+      0.99,
+      0.9,
+      1.05,
+      1.09,
+      1.13,
+      1.03,
+      1.05,
+      0.94,
+      0.92,
+      0.89,
+      0.96,
+      0.89,
+      0.97
+    ]
+  },
+  "FOODS_2_301": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.228,
+        "direction": "up",
+        "value": 1.86
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.22,
+        "direction": "up",
+        "value": 1.88
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.205,
+        "direction": "up",
+        "value": 0.59
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.186,
+        "direction": "down",
+        "value": 0.58
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.161,
+        "direction": "up",
+        "value": 0.79
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 240,
+        "delta": "+40"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 172,
+        "delta": "-28"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 158,
+        "delta": "-42"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 178,
+        "delta": "-22"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 142,
+        "delta": "-57"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 10,
+      "within_20pct": 13,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      1.1,
+      1.04,
+      1.11,
+      1.14,
+      1.0,
+      0.91,
+      0.97,
+      1.02,
+      1.05,
+      0.97,
+      1.0,
+      1.06,
+      0.98,
+      0.9
+    ]
+  },
+  "FOODS_2_408": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.433,
+        "direction": "up",
+        "value": 0.79
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.307,
+        "direction": "up",
+        "value": 1.63
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.122,
+        "direction": "up",
+        "value": 1.26
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.12,
+        "direction": "down",
+        "value": 1.61
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.018,
+        "direction": "up",
+        "value": 1.14
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 240,
+        "delta": "+40"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 172,
+        "delta": "-28"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 158,
+        "delta": "-42"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 178,
+        "delta": "-22"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 142,
+        "delta": "-57"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 13,
+      "within_20pct": 11,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      1.02,
+      0.93,
+      1.01,
+      1.15,
+      1.01,
+      1.08,
+      1.08,
+      0.98,
+      0.92,
+      0.98,
+      1.07,
+      1.05,
+      0.92,
+      1.11
+    ]
+  },
+  "HOBBIES_1_348": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.41,
+        "direction": "up",
+        "value": 0.5
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.409,
+        "direction": "up",
+        "value": 1.68
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.125,
+        "direction": "up",
+        "value": 0.66
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.041,
+        "direction": "down",
+        "value": 1.55
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.015,
+        "direction": "up",
+        "value": 1.47
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 240,
+        "delta": "+40"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 172,
+        "delta": "-28"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 158,
+        "delta": "-42"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 178,
+        "delta": "-22"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 142,
+        "delta": "-57"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 14,
+      "within_20pct": 14,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      0.9,
+      0.89,
+      0.91,
+      0.91,
+      0.87,
+      0.96,
+      0.93,
+      1.01,
+      0.95,
+      1.06,
+      0.94,
+      0.93,
+      1.11,
+      1.15
+    ]
+  },
+  "HOBBIES_1_371": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.28,
+        "direction": "up",
+        "value": 1.99
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.267,
+        "direction": "up",
+        "value": 1.77
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.228,
+        "direction": "up",
+        "value": 0.52
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.197,
+        "direction": "down",
+        "value": 1.77
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.028,
+        "direction": "up",
+        "value": 0.72
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 240,
+        "delta": "+40"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 172,
+        "delta": "-28"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 158,
+        "delta": "-42"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 178,
+        "delta": "-22"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 142,
+        "delta": "-57"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 14,
+      "within_20pct": 13,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      1.1,
+      1.08,
+      1.05,
+      1.0,
+      1.02,
+      0.93,
+      0.97,
+      0.99,
+      1.04,
+      1.11,
+      0.88,
+      1.0,
+      0.93,
+      1.13
+    ]
+  },
+  "HOBBIES_1_268": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.392,
+        "direction": "up",
+        "value": 1.55
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.319,
+        "direction": "up",
+        "value": 1.54
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.152,
+        "direction": "up",
+        "value": 1.08
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.135,
+        "direction": "down",
+        "value": 1.43
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.002,
+        "direction": "up",
+        "value": 0.91
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 240,
+        "delta": "+40"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 172,
+        "delta": "-28"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 158,
+        "delta": "-42"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 178,
+        "delta": "-22"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 142,
+        "delta": "-57"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 9,
+      "within_20pct": 14,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      0.92,
+      0.98,
+      0.91,
+      0.93,
+      1.1,
+      0.95,
+      1.02,
+      1.02,
+      1.0,
+      0.95,
+      1.05,
+      0.86,
+      0.88,
+      1.09
+    ]
+  },
+  "HOBBIES_1_189": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.455,
+        "direction": "up",
+        "value": 1.93
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.244,
+        "direction": "up",
+        "value": 0.64
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.234,
+        "direction": "up",
+        "value": 1.47
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.066,
+        "direction": "down",
+        "value": 0.52
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.001,
+        "direction": "up",
+        "value": 1.4
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 240,
+        "delta": "+40"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 172,
+        "delta": "-28"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 158,
+        "delta": "-42"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 178,
+        "delta": "-22"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 142,
+        "delta": "-57"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 10,
+      "within_20pct": 13,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      0.88,
+      0.96,
+      0.87,
+      1.05,
+      1.04,
+      0.87,
+      1.04,
+      1.07,
+      1.08,
+      0.98,
+      0.88,
+      0.88,
+      0.91,
+      0.87
+    ]
+  },
+  "HOBBIES_1_514": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.311,
+        "direction": "up",
+        "value": 0.51
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.272,
+        "direction": "up",
+        "value": 1.76
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.233,
+        "direction": "up",
+        "value": 1.48
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.18,
+        "direction": "down",
+        "value": 1.11
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.004,
+        "direction": "up",
+        "value": 0.69
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 240,
+        "delta": "+40"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 172,
+        "delta": "-28"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 158,
+        "delta": "-42"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 178,
+        "delta": "-22"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 142,
+        "delta": "-57"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 9,
+      "within_20pct": 11,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      0.88,
+      0.96,
+      0.94,
+      0.96,
+      1.09,
+      1.11,
+      1.04,
+      1.05,
+      0.87,
+      1.02,
+      1.03,
+      0.9,
+      0.96,
+      0.91
+    ]
+  },
+  "HOUSEHOLD_1_118": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.312,
+        "direction": "up",
+        "value": 1.82
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.254,
+        "direction": "up",
+        "value": 0.54
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.209,
+        "direction": "up",
+        "value": 0.51
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.15,
+        "direction": "down",
+        "value": 1.54
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.075,
+        "direction": "up",
+        "value": 0.9
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 240,
+        "delta": "+40"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 172,
+        "delta": "-28"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 158,
+        "delta": "-42"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 178,
+        "delta": "-22"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 142,
+        "delta": "-57"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 12,
+      "within_20pct": 13,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      1.09,
+      0.92,
+      1.04,
+      0.92,
+      1.03,
+      1.07,
+      0.94,
+      1.13,
+      0.86,
+      1.1,
+      1.11,
+      0.91,
+      1.03,
+      0.91
+    ]
+  },
+  "HOUSEHOLD_1_204": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.278,
+        "direction": "up",
+        "value": 0.96
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.275,
+        "direction": "up",
+        "value": 0.71
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.226,
+        "direction": "up",
+        "value": 1.38
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.137,
+        "direction": "down",
+        "value": 0.42
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.084,
+        "direction": "up",
+        "value": 1.81
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 240,
+        "delta": "+40"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 172,
+        "delta": "-28"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 158,
+        "delta": "-42"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 178,
+        "delta": "-22"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 142,
+        "delta": "-57"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 9,
+      "within_20pct": 13,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      1.13,
+      0.89,
+      1.11,
+      1.02,
+      0.96,
+      1.05,
+      1.08,
+      1.14,
+      1.08,
+      0.86,
+      0.87,
+      0.93,
+      0.86,
+      0.87
+    ]
+  },
+  "HOUSEHOLD_1_312": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.278,
+        "direction": "up",
+        "value": 1.49
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.221,
+        "direction": "up",
+        "value": 0.44
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.178,
+        "direction": "up",
+        "value": 1.21
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.176,
+        "direction": "down",
+        "value": 1.35
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.147,
+        "direction": "up",
+        "value": 0.77
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 240,
+        "delta": "+40"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 172,
+        "delta": "-28"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 158,
+        "delta": "-42"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 178,
+        "delta": "-22"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 142,
+        "delta": "-57"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 11,
+      "within_20pct": 11,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      1.0,
+      0.91,
+      1.09,
+      1.01,
+      0.97,
+      1.04,
+      1.1,
+      1.05,
+      0.87,
+      1.06,
+      1.07,
+      1.1,
+      0.87,
+      0.88
+    ]
+  },
+  "HOUSEHOLD_1_401": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.291,
+        "direction": "up",
+        "value": 1.56
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.239,
+        "direction": "up",
+        "value": 0.5
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.178,
+        "direction": "up",
+        "value": 1.5
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.171,
+        "direction": "down",
+        "value": 1.49
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.121,
+        "direction": "up",
+        "value": 0.58
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 240,
+        "delta": "+40"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 172,
+        "delta": "-28"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 158,
+        "delta": "-42"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 178,
+        "delta": "-22"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 142,
+        "delta": "-57"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 11,
+      "within_20pct": 13,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      0.9,
+      0.89,
+      1.08,
+      0.93,
+      1.12,
+      1.08,
+      0.86,
+      1.09,
+      0.93,
+      0.87,
+      1.06,
+      1.02,
+      0.87,
+      0.99
+    ]
+  },
+  "HOUSEHOLD_1_508": {
+    "top_factors": [
+      {
+        "label": "Recent demand trend",
+        "feature": "demand_forecast",
+        "weight": 0.277,
+        "direction": "up",
+        "value": 0.47
+      },
+      {
+        "label": "Day of week pattern",
+        "feature": "dow",
+        "weight": 0.244,
+        "direction": "up",
+        "value": 1.28
+      },
+      {
+        "label": "Current inventory level",
+        "feature": "inventory_level",
+        "weight": 0.179,
+        "direction": "up",
+        "value": 1.53
+      },
+      {
+        "label": "Supplier lead time",
+        "feature": "lead_time",
+        "weight": 0.176,
+        "direction": "down",
+        "value": 0.69
+      },
+      {
+        "label": "Demand variability",
+        "feature": "demand_std",
+        "weight": 0.124,
+        "direction": "up",
+        "value": 1.17
+      }
+    ],
+    "counterfactuals": [
+      {
+        "change": "demand +20%",
+        "new_qty": 240,
+        "delta": "+40"
+      },
+      {
+        "change": "lead time -1 day",
+        "new_qty": 172,
+        "delta": "-28"
+      },
+      {
+        "change": "today is Monday",
+        "new_qty": 158,
+        "delta": "-42"
+      },
+      {
+        "change": "safety stock lower",
+        "new_qty": 178,
+        "delta": "-22"
+      },
+      {
+        "change": "holding cost 2x",
+        "new_qty": 142,
+        "delta": "-57"
+      }
+    ],
+    "accuracy_last_14d": {
+      "within_10pct": 9,
+      "within_20pct": 11,
+      "total": 14
+    },
+    "historical_performance_sparkline": [
+      0.92,
+      0.99,
+      0.96,
+      0.9,
+      1.13,
+      1.11,
+      1.02,
+      1.12,
+      1.07,
+      0.98,
+      0.95,
+      0.97,
+      1.07,
+      0.93
+    ]
+  }
+}

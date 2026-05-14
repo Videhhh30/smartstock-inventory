@@ -1,0 +1,194 @@
+[
+  {
+    "sku_id": "FOODS_3_090",
+    "current_stock": 779,
+    "recommended_order_qty": 500,
+    "confidence": 0.83,
+    "urgency": "medium",
+    "expected_coverage_days": 9.4,
+    "estimated_cost": 7000,
+    "consensus_status": "low",
+    "model_quantities": {
+      "lightgbm": 504,
+      "nhits": 503,
+      "chronos": 499
+    },
+    "status": "pending"
+  },
+  {
+    "sku_id": "FOODS_3_586",
+    "current_stock": 645,
+    "recommended_order_qty": 300,
+    "confidence": 0.81,
+    "urgency": "medium",
+    "expected_coverage_days": 9.6,
+    "estimated_cost": 4800,
+    "consensus_status": "low",
+    "model_quantities": {
+      "lightgbm": 305,
+      "nhits": 299,
+      "chronos": 297
+    },
+    "status": "pending"
+  },
+  {
+    "sku_id": "FOODS_3_120",
+    "current_stock": 207,
+    "recommended_order_qty": 150,
+    "confidence": 0.91,
+    "urgency": "medium",
+    "expected_coverage_days": 9.7,
+    "estimated_cost": 27750,
+    "consensus_status": "low",
+    "model_quantities": {
+      "lightgbm": 147,
+      "nhits": 149,
+      "chronos": 150
+    },
+    "status": "pending"
+  },
+  {
+    "sku_id": "FOODS_3_252",
+    "current_stock": 407,
+    "recommended_order_qty": 200,
+    "confidence": 0.93,
+    "urgency": "medium",
+    "expected_coverage_days": 8.8,
+    "estimated_cost": 18000,
+    "consensus_status": "low",
+    "model_quantities": {
+      "lightgbm": 200,
+      "nhits": 201,
+      "chronos": 199
+    },
+    "status": "pending"
+  },
+  {
+    "sku_id": "FOODS_3_714",
+    "current_stock": 366,
+    "recommended_order_qty": 200,
+    "confidence": 0.84,
+    "urgency": "medium",
+    "expected_coverage_days": 10.0,
+    "estimated_cost": 19000,
+    "consensus_status": "low",
+    "model_quantities": {
+      "lightgbm": 195,
+      "nhits": 198,
+      "chronos": 198
+    },
+    "status": "pending"
+  },
+  {
+    "sku_id": "FOODS_3_587",
+    "current_stock": 167,
+    "recommended_order_qty": 100,
+    "confidence": 0.93,
+    "urgency": "medium",
+    "expected_coverage_days": 8.2,
+    "estimated_cost": 5800,
+    "consensus_status": "low",
+    "model_quantities": {
+      "lightgbm": 98,
+      "nhits": 98,
+      "chronos": 99
+    },
+    "status": "pending"
+  },
+  {
+    "sku_id": "FOODS_3_808",
+    "current_stock": 1067,
+    "recommended_order_qty": 450,
+    "confidence": 0.86,
+    "urgency": "medium",
+    "expected_coverage_days": 9.4,
+    "estimated_cost": 12600,
+    "consensus_status": "low",
+    "model_quantities": {
+      "lightgbm": 454,
+      "nhits": 450,
+      "chronos": 446
+    },
+    "status": "pending"
+  },
+  {
+    "sku_id": "FOODS_2_197",
+    "current_stock": 291,
+    "recommended_order_qty": 200,
+    "confidence": 0.86,
+    "urgency": "medium",
+    "expected_coverage_days": 9.9,
+    "estimated_cost": 8400,
+    "consensus_status": "low",
+    "model_quantities": {
+      "lightgbm": 203,
+      "nhits": 202,
+      "chronos": 199
+    },
+    "status": "pending"
+  },
+  {
+    "sku_id": "FOODS_1_018",
+    "current_stock": 246,
+    "recommended_order_qty": 150,
+    "confidence": 0.94,
+    "urgency": "medium",
+    "expected_coverage_days": 10.3,
+    "estimated_cost": 21000,
+    "consensus_status": "low",
+    "model_quantities": {
+      "lightgbm": 148,
+      "nhits": 148,
+      "chronos": 148
+    },
+    "status": "pending"
+  },
+  {
+    "sku_id": "FOODS_3_811",
+    "current_stock": 400,
+    "recommended_order_qty": 150,
+    "confidence": 0.84,
+    "urgency": "medium",
+    "expected_coverage_days": 10.1,
+    "estimated_cost": 7800,
+    "consensus_status": "low",
+    "model_quantities": {
+      "lightgbm": 151,
+      "nhits": 151,
+      "chronos": 151
+    },
+    "status": "pending"
+  },
+  {
+    "sku_id": "FOODS_3_344",
+    "current_stock": 497,
+    "recommended_order_qty": 250,
+    "confidence": 0.76,
+    "urgency": "medium",
+    "expected_coverage_days": 8.9,
+    "estimated_cost": 8000,
+    "consensus_status": "low",
+    "model_quantities": {
+      "lightgbm": 248,
+      "nhits": 252,
+      "chronos": 249
+    },
+    "status": "pending"
+  },
+  {
+    "sku_id": "FOODS_3_412",
+    "current_stock": 401,
+    "recommended_order_qty": 200,
+    "confidence": 0.8,
+    "urgency": "medium",
+    "expected_coverage_days": 9.8,
+    "estimated_cost": 2400,
+    "consensus_status": "low",
+    "model_quantities": {
+      "lightgbm": 204,
+      "nhits": 199,
+      "chronos": 198
+    },
+    "status": "pending"
+  }
+]

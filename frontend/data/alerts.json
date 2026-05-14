@@ -1,0 +1,62 @@
+[
+  {
+    "id": "alert_001",
+    "severity": "critical",
+    "type": "stockout_risk",
+    "message": "FOODS_3_808 (UHT Milk) at Store C will stockout in 2 days at current demand pace.",
+    "affected_skus": [
+      "FOODS_3_808"
+    ],
+    "created_at": "2026-05-13T22:00:00Z",
+    "action": "review_order",
+    "active": true
+  },
+  {
+    "id": "alert_002",
+    "severity": "warning",
+    "type": "demand_spike",
+    "message": "FOODS_2_301 (Tomatoes) showing +34% demand spike vs 7-day average. Weekend buying pattern detected.",
+    "affected_skus": [
+      "FOODS_2_301"
+    ],
+    "created_at": "2026-05-13T19:00:00Z",
+    "action": "review_forecast",
+    "active": true
+  },
+  {
+    "id": "alert_003",
+    "severity": "info",
+    "type": "model_disagreement",
+    "message": "LightGBM and Chronos disagree by 22% on FOODS_3_120 (Basmati Rice). Manual review recommended.",
+    "affected_skus": [
+      "FOODS_3_120"
+    ],
+    "created_at": "2026-05-13T18:00:00Z",
+    "action": "review_forecast",
+    "active": true
+  },
+  {
+    "id": "alert_004",
+    "severity": "warning",
+    "type": "overstock",
+    "message": "FOODS_3_120 (Basmati Rice) warehouse stock at 19.5 days. Consider pausing orders.",
+    "affected_skus": [
+      "FOODS_3_120"
+    ],
+    "created_at": "2026-05-13T21:00:00Z",
+    "action": "review_inventory",
+    "active": true
+  },
+  {
+    "id": "alert_005",
+    "severity": "success",
+    "type": "recovered",
+    "message": "FOODS_3_586 (Whole Wheat Bread) stock levels restored after last week's shortage.",
+    "affected_skus": [
+      "FOODS_3_586"
+    ],
+    "created_at": "2026-05-13T23:00:00Z",
+    "action": null,
+    "active": true
+  }
+]

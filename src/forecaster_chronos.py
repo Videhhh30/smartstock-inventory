@@ -116,6 +116,7 @@ class ChronosForecaster:
 
     def predict_next(self, history: np.ndarray) -> float:
         import torch
+        torch.manual_seed(42)  # Chronos-Bolt quantile heads are deterministic; seed for auditability
 
         if len(history) < self.min_history:
             return float(history[-1]) if len(history) else 0.0

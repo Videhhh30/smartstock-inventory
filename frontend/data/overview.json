@@ -1,0 +1,34 @@
+{
+  "headline_stats": [
+    {
+      "label": "Forecast RMSE",
+      "value": "23.2",
+      "unit": "units",
+      "note": "Chronos-Bolt zero-shot (best model)"
+    },
+    {
+      "label": "vs Naive Baseline",
+      "value": "-15.8%",
+      "unit": "",
+      "note": "RMSE improvement on 389-day test set"
+    },
+    {
+      "label": "Policies Audited",
+      "value": "11",
+      "unit": "policies",
+      "note": "Automated reward-hacking detection"
+    },
+    {
+      "label": "SKUs Optimised",
+      "value": "30",
+      "unit": "SKUs",
+      "note": "Phase 7 multi-SKU joint optimization"
+    }
+  ],
+  "project": {
+    "dataset": "M5 Walmart (FOODS_3_090 @ CA_1)",
+    "days": 1941,
+    "models": 3,
+    "phases": 7
+  }
+}
